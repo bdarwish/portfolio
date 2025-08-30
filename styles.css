@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 /* Fonts */
 .roboto-light {
 	font-family: "Roboto", sans-serif;
